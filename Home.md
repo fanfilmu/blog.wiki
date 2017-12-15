@@ -1,0 +1,1 @@
+Na tych stronach znajdują się różne zadania związane z tworzonym blogiem.
