@@ -1,7 +1,7 @@
 Dodaj możliwość flagowania (jako "podejrzane") obiektów - artykułów i komentarzy.
 
 Etap 1.
-1. Dodaj model `Flag` z relacją polimorficzną `flaggable`, informującą jaki rekord jest oflagowany
+1. Dodaj model `Flag` z relacją polimorficzną `flaggable`, informującą jaki rekord jest oflagowany. [Relacje polimorficzne](http://guides.rubyonrails.org/association_basics.html#polymorphic-associations)
 2. Stwórz moduł `Flaggable` w `models/concerns`, który doda następujące metody instancyjne do klas, do których zostanie zaincludowany:
 
 * `#flag!` - tworzy nowy rekord `Flag` powiązany z danym rekordem
